@@ -1,0 +1,24 @@
+# Build artifacts
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/compile_commands.json
+
+# External deps and models
+/external/whisper.cpp/
+/models/
+
+# Runtime output
+/transcripts/
+
+# IDE/editor
+/.vscode/
+/.vs/
+*.code-workspace
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+
